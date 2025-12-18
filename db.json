@@ -1,0 +1,164 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "id": 2,
+      "username": "user1",
+      "password": "userpass"
+    }
+  ],
+  "packages": [
+    {
+      "id": 1,
+      "name": "Paket Basic",
+      "data": "5 GB",
+      "provider": "Provider A",
+      "price": 25000
+    },
+    {
+      "id": 2,
+      "name": "Paket Standar",
+      "data": "10 GB",
+      "provider": "Provider B",
+      "price": 50000
+    },
+    {
+      "id": 3,
+      "name": "Paket Premium",
+      "data": "20 GB",
+      "provider": "Provider A",
+      "price": 100000
+    },
+    {
+      "id": 4,
+      "name": "Paket Gold",
+      "data": "30 GB",
+      "provider": "Provider C",
+      "price": 150000
+    },
+    {
+      "id": 5,
+      "name": "Paket Platinum",
+      "data": "50 GB",
+      "provider": "Provider B",
+      "price": 200000
+    },
+    {
+      "id": 6,
+      "name": "Paket Diamond",
+      "data": "100 GB",
+      "provider": "Provider A",
+      "price": 350000
+    }
+  ],
+  "customers": [
+    {
+      "id": "CST001",
+      "name": "Budi Santoso",
+      "phone": "0812-3456-7890",
+      "email": "budi@email.com",
+      "address": "Jakarta Selatan",
+      "status": "Aktif"
+    },
+    {
+      "id": "CST002",
+      "name": "Siti Nurhaliza",
+      "phone": "0813-4567-8901",
+      "email": "siti@email.com",
+      "address": "Bandung",
+      "status": "Aktif"
+    },
+    {
+      "id": "CST003",
+      "name": "Ahmad Rizki",
+      "phone": "0814-5678-9012",
+      "email": "ahmad@email.com",
+      "address": "Surabaya",
+      "status": "Aktif"
+    },
+    {
+      "id": "CST004",
+      "name": "Dewi Lestari",
+      "phone": "0815-6789-0123",
+      "email": "dewi@email.com",
+      "address": "Yogyakarta",
+      "status": "Aktif"
+    },
+    {
+      "id": "CST005",
+      "name": "Rudi Hartono",
+      "phone": "0816-7890-1234",
+      "email": "rudi@email.com",
+      "address": "Semarang",
+      "status": "Aktif"
+    },
+    {
+      "id": "CST006",
+      "name": "Adi Putra",
+      "phone": "08973838383",
+      "email": "adiputra@gmail.com",
+      "address": "Papua",
+      "status": "Aktif"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "customer": "Budi Santoso",
+      "paket": "Paket 10 GB",
+      "price": 50000,
+      "date": "2025-12-17",
+      "method": "Transfer Bank",
+      "status": "Berhasil"
+    },
+    {
+      "id": 2,
+      "customer": "Siti Nurhaliza",
+      "paket": "Paket 20 GB",
+      "price": 100000,
+      "date": "2025-12-17",
+      "method": "E-Wallet",
+      "status": "Berhasil"
+    },
+    {
+      "id": 3,
+      "customer": "Ahmad Rizki",
+      "paket": "Paket 50 GB",
+      "price": 200000,
+      "date": "2025-12-17",
+      "method": "Transfer Bank",
+      "status": "Pending"
+    },
+    {
+      "id": 4,
+      "customer": "Dewi Lestari",
+      "paket": "Paket 100 GB",
+      "price": 350000,
+      "date": "2025-12-16",
+      "method": "Cash",
+      "status": "Berhasil"
+    },
+    {
+      "id": 5,
+      "customer": "Rudi Hartono",
+      "paket": "Paket 30 GB",
+      "price": 150000,
+      "date": "2025-12-16",
+      "method": "E-Wallet",
+      "status": "Berhasil"
+    },
+    {
+      "id": 6,
+      "customer": "Adi Putra",
+      "paket": "Paket 30 GB",
+      "price": 150000,
+      "date": "2025-12-17",
+      "method": "Transfer Bank",
+      "status": "Berhasil"
+    }
+  ]
+}

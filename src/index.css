@@ -1,0 +1,27 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', Roboto, Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #24303f;
+}
+
+.app-root {
+  height: 100vh;
+}
+
+/* utility */
+.container-tight {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+/* Make the app full-bleed: remove any default gaps around top/bottom */
+html, body, #root, .app-root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
